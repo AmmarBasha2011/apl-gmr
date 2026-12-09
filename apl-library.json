@@ -1,20 +1,20 @@
 {
-  "name": "gmr",
-  "package": "gmr",
-  "version": "1.0.0",
-  "title": "مكتبة gmr — مكتبة gmr للغة APL للغة APL",
-  "description": "مكتبة gmr للغة APL. كلمات عربية للغة APL تلف حزمة gmr.",
-  "entry": "gmr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gmr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gmr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gmr"
+ "name": "gmr",
+ "package": "gmr",
+ "version": "1.0.0",
+ "title": "مكتبة gmr للغة APL",
+ "description": "مكتبة gmr للغة APL. كلمات عربية للغة APL تلف حزمة gmr.",
+ "entry": "gmr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gmr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gmr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gmr"
 }
