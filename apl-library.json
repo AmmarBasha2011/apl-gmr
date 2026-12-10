@@ -3,7 +3,7 @@
  "package": "gmr",
  "version": "1.0.0",
  "title": "مكتبة gmr للغة APL",
- "description": "مكتبة gmr للغة APL. كلمات عربية للغة APL تلف حزمة gmr.",
+ "description": "انحدار خليط غاوسي بأسماء عربية: حساب كثافة الاحتمال والمسؤوليات.",
  "entry": "gmr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
